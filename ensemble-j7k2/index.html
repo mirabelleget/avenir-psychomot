@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ensemble</title>
+<meta name="apple-mobile-web-app-title" content="Ensemble">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-512.png">
+<meta name="theme-color" content="#0f6b78">
+<style>
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#e4f4f3;color:#14363f;font:18px/1.4 system-ui,-apple-system,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+img{width:120px;height:120px;border-radius:27px}
+a{display:inline-block;background:#0f6b78;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:14px}
+</style>
+</head>
+<body>
+<img src="icon-512.png" alt="">
+<p id="msg">Pour avoir cette icône sur votre iPhone : touchez le bouton Partager (le carré avec une flèche), puis « Sur l'écran d'accueil », puis Ajouter.</p>
+<a href="https://claude.ai/artifact/CEFpC8k6DHC9SvScj9YKZp">Ouvrir mon appli</a>
+<script>
+var APP='https://claude.ai/artifact/CEFpC8k6DHC9SvScj9YKZp';
+if(/[?&]go\b/.test(location.search)){
+  document.getElementById('msg').textContent="Ouverture de « Ce qu'on prépare ensemble »…";
+  location.replace(APP);
+}else{
+  // L'icône ajoutée gardera l'adresse avec ?go : elle ouvrira directement l'appli.
+  history.replaceState(null,'',location.pathname+'?go');
+}
+</script>
+</body>
+</html>
